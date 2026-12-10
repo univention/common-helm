@@ -4,7 +4,7 @@
 
 # Inspired by: https://hynek.me/articles/docker-uv/
 
-ARG UCS_BASE_IMAGE_TAG=5.3.0-build.20261203@sha256:b507d3a36e6a0750a9f9e72fc24c5b6c04b012650d70fb20bc82bdb4eb8d10ab
+ARG UCS_BASE_IMAGE_TAG=5.3.0-build.20261210@sha256:a0cfb93a80bcb1f4917d701988de77796685b729ff178d7cb53ab46be1365578
 ARG UCS_BASE_IMAGE=gitregistry.knut.univention.de/univention/dev/projects/ucs-base-image/ucs-base
 
 FROM ${UCS_BASE_IMAGE}:${UCS_BASE_IMAGE_TAG} AS build
