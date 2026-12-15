@@ -16,7 +16,7 @@ RUN apt-get --assume-yes --verbose-versions --no-install-recommends install \
       python3.13-venv
 
 COPY --from=ghcr.io/astral-sh/uv:0.13.15@sha256:9e1afff0fa28872489c48436636abdb8b81f1a7cb4ad2052e73cb28b834f0027 /uv /usr/local/bin/uv
-COPY --from=alpine/helm:4.1.1@sha256:e71af664cfcdf7cc32c94b0c700c7f9a95233686514656d1a25e2120a1ac9a0e /usr/bin/helm /usr/local/bin/helm
+COPY --from=alpine/helm:4.3.3@sha256:7a67b35df96f2ebc295072d4748a82853224c8ea70eed5aaddc107482d0589ba /usr/bin/helm /usr/local/bin/helm
 
 ENV UV_LINK_MODE=copy \
   UV_COMPILE_BYTECODE=1 \
